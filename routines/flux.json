@@ -1,6 +1,717 @@
 [
  {
   "source": "Review of Economic Studies",
+  "date": "2026-12-01",
+  "title": "The Roles of Borrower Private Information and Mortgage Relief Design in Foreclosure Prevention",
+  "authors": "Lauri Kytömaa",
+  "url": "https://doi.org/10.1093/restud/rdag126",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Quarterly Journal of Economics",
+  "date": "2026-11-30",
+  "title": "The Polarization Paradox: Why More Connections Can Divide Us",
+  "authors": "Arthur Campbell, C Matthew Leister, Philip Ushchev, Yves Zenou",
+  "url": "https://doi.org/10.1093/qje/qjag062",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Innovation Engel Curve",
+  "authors": "Vasco M. Carvalho, Nir Jaimovich, Sergio Rebelo",
+  "url": "https://doi.org/10.3386/w35995",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Misallocation in Differentiated Product Markets: Evidence from Collusion under Uniform Pricing",
+  "authors": "Daniel V. Chaves, Robert Clark, Marco Duarte, Jean-François Houde",
+  "url": "https://doi.org/10.3386/w36086",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Optimal Immigration and Long-Run Growth",
+  "authors": "Andrew B. Abel, Stavros Panageas",
+  "url": "https://doi.org/10.3386/w36087",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Where It All Begins: Eurodollars and International Monetary Policy Transmission under Bretton Woods",
+  "authors": "Guillaume Bazot, Eric Monnet, Matthias Morys",
+  "url": "https://doi.org/10.3386/w36088",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Structural Macroeconomics with AI Agents",
+  "authors": "Antonio Coppola, Andreas Schaab",
+  "url": "https://doi.org/10.3386/w36089",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Equality of Opportunity vs Equality of Outcomes: A Theory of Optimal Predistribution",
+  "authors": "Raj Chetty, Henrik Kleven, Damián Vergara, Danny Yagan",
+  "url": "https://doi.org/10.3386/w36090",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Climate Risk in Dynamic Spatial Equilibrium",
+  "authors": "Adrien Bilal, Santiago Franco, Esteban Rossi-Hansberg",
+  "url": "https://doi.org/10.3386/w36091",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Do Information Sharing Platforms Facilitate Coordination? Evidence from the Collapse of a Cartel",
+  "authors": "Robert Clark, Jean-François Houde",
+  "url": "https://doi.org/10.3386/w36092",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Rise of the Contract Workforce in U.S. Manufacturing",
+  "authors": "Matthew Dey, Susan N. Houseman",
+  "url": "https://doi.org/10.3386/w36093",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Unafraid and Underpaid: Occupational Choice When Workers Disagree About AI",
+  "authors": "Joshua S. Gans, Peter Landry",
+  "url": "https://doi.org/10.3386/w36094",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Skills That Pay: The Differential Returns to Academic Achievement",
+  "authors": "Cameron Conrad, Nolan G. Pope, George W. Zuo",
+  "url": "https://doi.org/10.3386/w36095",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Not All Bids Are Equal: Racial Gaps in the Housing Market",
+  "authors": "Zach Babat, Jonathan Goodman, Lu Han, Christopher Timmins",
+  "url": "https://doi.org/10.3386/w36096",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Rate of Return on an Investment to Eliminate Hepatitis C in the U.S.",
+  "authors": "Tomas J. Philipson, Deyu Zhang, Shumaila Abbasi, Qi Zhao, Katherine J. Kosch, Manish Mittal",
+  "url": "https://doi.org/10.3386/w36097",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Do Firm Effects Add Up?",
+  "authors": "Xun Huang, Thibaut Lamadon, Magne Mogstad, Daniel Wilhelm, Azeem Shaikh",
+  "url": "https://doi.org/10.3386/w36098",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda",
+  "authors": "Lasse Brune, Kim Fe Cramer, Dean Karlan, Natalia Seimel, Christopher R. Udry",
+  "url": "https://doi.org/10.3386/w36099",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Social Security Math and Modeling: A Primer for Economists",
+  "authors": "Kent Smetters",
+  "url": "https://doi.org/10.3386/w36100",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Pricing the Graduate Ladder: Years, Degrees, and the Measured Return to Education",
+  "authors": "Sarah Turner",
+  "url": "https://doi.org/10.3386/w36101",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Relationships and Responsibility",
+  "authors": "Laura E. Boudreau, Julia Cajal-Grossi, Canyon Can, Rocco Macchiavello",
+  "url": "https://doi.org/10.3386/w36102",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Optimal Tariffs with Trade Dynamics",
+  "authors": "George A. Alessandria, Jiaxiaomei Ding, Shafaat Y. Khan, Carter B. Mix",
+  "url": "https://doi.org/10.3386/w36103",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Market Returns, Social Value, and the Direction of Innovation: Evidence from U.S. Biomedical R&D",
+  "authors": "Luis Cabral, Chiara Gardenghi, Deepak Hegde, Junrui Lin",
+  "url": "https://doi.org/10.3386/w36104",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "A Theory of Strategic Sovereignty",
+  "authors": "Sultan Mehmood, Shahir Safi, Leonard Wantchekon",
+  "url": "https://doi.org/10.3386/w36106",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Returns to College(s): Evaluating College Value-Added",
+  "authors": "Jack Mountjoy, Brent R. Hickman",
+  "url": "https://doi.org/10.3386/w36107",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Interest Rate Caps, Corporate Lending, and Bank Market Power: Evidence from Bangladesh",
+  "authors": "Yusuke Kuroishi, Cameron LaPoint, Yuhei Miyauchi",
+  "url": "https://doi.org/10.3386/w36108",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Police can Improve Arrest Rates for Shootings: A Quasi-experimental Evaluation of the Denver FAST Unit",
+  "authors": "Anthony A. Braga, Philip J. Cook, Ajenai Clemmons, Lisa Barao, Aaron Chalfin, John MacDonald, Ben Struhl",
+  "url": "https://doi.org/10.3386/w36109",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Reference Points as Information",
+  "authors": "Mark Dean, Benjamin Enke, Thomas Graeber, Pietro Ortoleva",
+  "url": "https://doi.org/10.3386/w36110",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-12-01",
+  "title": "The Impact of Female Teachers on Female Students’ Lifetime Well-Being",
+  "authors": "David Card, Ciprian Domnisoru, Seth Sanders, Lowell Taylor, Victoria Udalova",
+  "url": "https://doi.org/10.1086/744712",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-12-01",
+  "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
+  "authors": "Tobias Broer, Alexandre N Kohlhas, Kurt Mitman, Kathrin Schlafmann",
+  "url": "https://doi.org/10.1086/745133",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Herzog, Lisa. The Democratic Marketplace: How a More Equal Economy Can Save our Political Ideals",
+  "authors": "Julia Cagé",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r6",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Hanlon, W. Walker. The Laissez-Faire Experiment: Why Britain Embraced and Then Abandoned Small Government, 1800–1914",
+  "authors": "Eric Melander",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r5",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Berman, Jillian. Sunk Cost: Who’s to Blame for the Nation’s Broken Student Loan System and How to Fix It",
+  "authors": "Michael Dinerstein",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r3",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Bankovsky, Miriam. Economics and the Family: A Social and Political History",
+  "authors": "Ana Reynoso",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r1",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Central Bank Digital Currency and Monetary Architecture",
+  "authors": "Dirk Niepelt",
+  "url": "https://doi.org/10.1257/jel.20261798",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Benigno, Pierpaolo. Monetary Economics and Policy: A Foundation for Modern Currency Systems",
+  "authors": "Jordi Galí",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r2",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "JEL Classification System",
+  "authors": "",
+  "url": "https://doi.org/10.1257/jel.64.4.1489",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Diermeier, Daniel, and Brett C. Sweet. Mission and Margin: A Practical Guide to University Finances",
+  "authors": "John Y. Campbell",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r4",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "The First 1,000 Days and Beyond: The Process of Child Development",
+  "authors": "Orazio P. Attanasio",
+  "url": "https://doi.org/10.1257/jel.20261805",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "An Introduction to Double/Debiased Machine Learning",
+  "authors": "Achim Ahrens, Victor Chernozhukov, Christian Hansen, Damian Kozbur, Mark E. Schaffer, Thomas Wiemann",
+  "url": "https://doi.org/10.1257/jel.20261758",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Weinzierl, Matthew, and Brendan Rosseau. Space to Grow: Unlocking the Final Economic Frontier",
+  "authors": "Alessio Terzi",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r8",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Annotated Listing of New Books",
+  "authors": "",
+  "url": "https://doi.org/10.1257/jel.64.4.1427",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Beyond Social Death: A Review Essay of Enslavement: Past and Present by Orlando Patterson",
+  "authors": "Leonard Wantchekon",
+  "url": "https://doi.org/10.1257/jel.20261808",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "May, Ann Mari. Gender and the Dismal Science: Women in the Early Years of the Economics Profession",
+  "authors": "Donna K. Ginther",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews.r7",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Early Learning across Decades: Advances in Measuring Head Start Effectiveness",
+  "authors": "Chloe R. Gibbs",
+  "url": "https://doi.org/10.1257/jel.20261768",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "The Economics of Age at School Entry: Insights from Evidence and Methods",
+  "authors": "Mariagrazia Cavallo, Elizabeth Dhuey, Luca Fumarco, Levi Halewyck, Simon ter Meulen",
+  "url": "https://doi.org/10.1257/jel.20261809",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Book Reviews",
+  "authors": "",
+  "url": "https://doi.org/10.1257/jel.64.4.reviews",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Journal of Economic Literature , December 2026, Volume LXIV, Number 4",
+  "authors": "",
+  "url": "https://doi.org/10.1257/jel.64.4.1",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Using Machine Learning to Generate, Clarify, and Improve Economic Models",
+  "authors": "Annie Liang",
+  "url": "https://doi.org/10.1257/jel.20261783",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Journal of Economic Literature",
+  "date": "2026-12-01",
+  "title": "Doctoral Dissertations in Economics One-Hundred-Twenty-First Annual List",
+  "authors": "",
+  "url": "https://doi.org/10.1257/jel.64.4.1505",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-06",
+  "title": "DP22253 A Theory of Political Acquisitions",
+  "authors": "Matteo Broso, Tommaso Valletti",
+  "url": "https://cepr.org/publications/dp22253",
+  "programme": "Industrial Organization, Political Economy",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-06",
+  "title": "DP22255 Enlightenment Under Autocracy: The Intellectual Origins of Liberalism in China",
+  "authors": "Xizi Luo, Melanie Meng Xue",
+  "url": "https://cepr.org/publications/dp22255",
+  "programme": "Economic History, Political Economy",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-06",
+  "title": "DP22256 Unequal Connections: Segregation, Friendship Networks and Racial Labor Market Gaps",
+  "authors": "Effrosyni Adamopoulou, Tristany Armangué-Jubert, Nezih Guner, Alessandro Ruggieri",
+  "url": "https://cepr.org/publications/dp22256",
+  "programme": "Labour Economics, Macroeconomics and Growth",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-06",
+  "title": "DP22254 Prompt-Based Search Markets",
+  "authors": "Daniel Garcia, Maarten Janssen",
+  "url": "https://cepr.org/publications/dp22254",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-05",
+  "title": "DP22249 Slum Demolitions without Rehousing: Long-run Evidence from Victorian London",
+  "authors": "Ran Abramitzky, Elibeth Cirilo Mendoza, Yiming He, Stephan Maurer, Guy Michaels, Omry Yoresh",
+  "url": "https://cepr.org/publications/dp22249",
+  "programme": "International Trade and Regional Economics, Labour Economics",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-05",
+  "title": "DP22252 Polarizing Effects of Political Propaganda",
+  "authors": "Giampaolo Bonomi, Guido Tabellini",
+  "url": "https://cepr.org/publications/dp22252",
+  "programme": "Political Economy",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-05",
+  "title": "DP22251 Beyond the Bars: Labor Market Valuations among Incarcerated Individuals",
+  "authors": "Francesco Drago, Massimo FInocchiaro Castro, Calogero Guccio",
+  "url": "https://cepr.org/publications/dp22251",
+  "programme": "Labour Economics",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22250 Who Owns Growth?",
+  "authors": "Luigi Maria Briglia, Ralph Luetticke, Łukasz Rachel",
+  "url": "https://cepr.org/publications/dp22250",
+  "programme": "Macroeconomics and Growth",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22246 The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+  "authors": "Adem Atmaz, Michael Bauer, Andrea Buffa, Mikhail Chernov",
+  "url": "https://cepr.org/publications/dp22246",
+  "programme": "Asset Pricing",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22248 Are English Premier League teams paid like bureaucrats? An incentive analysis of monetary match importance",
+  "authors": "Jeffrey Cisyk, Pascal Courty, Amin Kouhbor",
+  "url": "https://cepr.org/publications/dp22248",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22245 Relationships and Responsibility",
+  "authors": "Laura Boudreau, Julia Cajal-Grossi, Canyon Keanu Can, Rocco Macchiavello",
+  "url": "https://cepr.org/publications/dp22245",
+  "programme": "Development Economics, International Trade and Regional Economics, Labour Economics, Organizational Economics",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22244 Farms, Forests and Cities: Structural Transformation of Land and the Carbon Balance",
+  "authors": "Nicolas Coeurdacier, Cecile Gaubert, Emeric Henry",
+  "url": "https://cepr.org/publications/dp22244",
+  "programme": "International Trade and Regional Economics",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22243 Too Big to Bind? China’s Rise and the Fragility of Trade Cooperation",
+  "authors": "Ahmad Lashkaripour",
+  "url": "https://cepr.org/publications/dp22243",
+  "programme": "International Trade and Regional Economics",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22247 Foul Play: The impact of financial incentives on aggression in sports",
+  "authors": "Jeffrey Cisyk, Pascal Courty, Amin Kouhbor",
+  "url": "https://cepr.org/publications/dp22247",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-04",
+  "title": "DP22242 Tickets as Gifts: Rationing, Resale, and Welfare",
+  "authors": "Pascal Courty",
+  "url": "https://cepr.org/publications/dp22242",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-03",
+  "title": "DP22241 The Intrinsic Valuation of Biodiversity Loss",
+  "authors": "Adrien Bilal, Noemie Pinardon-Touati, Conor Walsh",
+  "url": "https://cepr.org/publications/dp22241",
+  "programme": "Public Economics, Climate Change and the Environment",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-03",
+  "title": "DP22240 Reducing mental-health stigma and encouraging help-seeking: A randomized online intervention in Spain",
+  "authors": "Antonio Cabrales, Mengjia Chen, Maria Cubel, Santiago Sancehz-Pages, Christiane Schwieren, Judit Vall-Castello",
+  "url": "https://cepr.org/publications/dp22240",
+  "programme": "Public Economics",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-03",
+  "title": "DP22239 The Limits of Capital: Grant and Loan Experiments with an Anti-Poverty Program in Uganda",
+  "authors": "Lasse Brune, Kim Cramer, Dean Karlan, Natalia Seimel, Christopher Udry",
+  "url": "https://cepr.org/publications/dp22239",
+  "programme": "Development Economics",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-02",
+  "title": "DP22238 Strategic Monetary Policy in Open Economies",
+  "authors": "Louphou Coulibaly, Charles Engel",
+  "url": "https://cepr.org/publications/dp22238",
+  "programme": "International Macroeconomics and Finance",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-02",
+  "title": "DP22237 The Dynamic Effects of Temperature on Human Capital",
+  "authors": "Kyle Emerick, Maggie Liu, Yogita Shamdasani, Vis Taraz",
+  "url": "https://cepr.org/publications/dp22237",
+  "programme": "Development Economics, Labour Economics, Climate Change and the Environment",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-01",
+  "title": "DP22235 Procurement without Priors: A Simple Mechanism and its Notable Performance",
+  "authors": "Dirk Bergemann, Tibor Heumann, Stephen Morris",
+  "url": "https://cepr.org/publications/dp22235",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-01",
+  "title": "DP22234 Patent Vouchers as Innovation Incentives: Theory and Evidence from Europe",
+  "authors": "Pierre Dubois, Paul-Henri Moisson, Jean Tirole",
+  "url": "https://cepr.org/publications/dp22234",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-01",
+  "title": "DP22236 Beyond the Wisdom of the Crowd: Concentrated Informed Trading in Earnings Prediction Markets",
+  "authors": "Wan Chu Cheong, Ane Tamayo",
+  "url": "https://cepr.org/publications/dp22236",
+  "programme": "Asset Pricing",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
+  "authors": "Amitabh Chandra, Maurice Dalton, Douglas O. Staiger",
+  "url": "https://doi.org/10.1257/aer.20231366",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Predictably Unpredictable Inspections",
+  "authors": "Ashvin Gandhi, Andrew Olenski, Maggie Shi",
+  "url": "https://doi.org/10.1257/aer.20251956",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+  "authors": "Victor Almeida, Carlos Esquivel, Timothy J. Kehoe, Juan Pablo Nicolini",
+  "url": "https://doi.org/10.1257/aer.20241072",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Front Matter",
+  "authors": "",
+  "url": "https://doi.org/10.1257/aer.116.12.i",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Difference-in-Differences with a Continuous Treatment",
+  "authors": "Brantly Callaway, Andrew Goodman-Bacon, Pedro H. C. Sant’Anna",
+  "url": "https://doi.org/10.1257/aer.20240137",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+  "authors": "Wanchang Zhang",
+  "url": "https://doi.org/10.1257/aer.20240699",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+  "authors": "Oyebola Okunogbe",
+  "url": "https://doi.org/10.1257/aer.20230586",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+  "authors": "Alan Olivi, Vincent Sterk, Dajana Xhani",
+  "url": "https://doi.org/10.1257/aer.20240338",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+  "authors": "Davide Cantoni",
+  "url": "https://doi.org/10.1257/aer.20250473",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "The Inflation Accelerator",
+  "authors": "Andres Blanco, Corina Boar, Callum Jones, Virgiliu Midrigan",
+  "url": "https://doi.org/10.1257/aer.20250446",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Patient Costs and Physicians’ Information",
+  "authors": "Michael J. Dickstein, Jihye Jeon, Eduardo Morales",
+  "url": "https://doi.org/10.1257/aer.20231717",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Disentangling Exploration from Exploitation",
+  "authors": "Alessandro Lizzeri, Eran Shmaya, Leeat Yariv",
+  "url": "https://doi.org/10.1257/aer.20241283",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Retraction of “The Long-Term Effects of Management and Technology Transfers”",
+  "authors": "",
+  "url": "https://doi.org/10.1257/aer.2026notice",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "American Economic Review",
+  "date": "2026-12-01",
+  "title": "Investment, Emissions, and Reliability in Electricity Markets",
+  "authors": "Jonathan T. Elliott",
+  "url": "https://doi.org/10.1257/aer.20240168",
+  "collecte": "2026-12-07"
+ },
+ {
+  "source": "Review of Economic Studies",
   "date": "2026-11-25",
   "title": "Fine Stratification of Survey Experiments",
   "authors": "Max Cytrynbaum",
