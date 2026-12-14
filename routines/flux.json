@@ -1,6 +1,322 @@
 [
  {
   "source": "Review of Economic Studies",
+  "date": "2026-12-08",
+  "title": "Does Speculation in Financial Markets have Real Effects?",
+  "authors": "Tao Li, MarK Loewenstein",
+  "url": "https://doi.org/10.1093/restud/rdag133",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Review of Economic Studies",
+  "date": "2026-12-14",
+  "title": "Markups, Labor Market Inequality and the Nature of Work",
+  "authors": "Greg Kaplan, Piotr Zoch",
+  "url": "https://doi.org/10.1093/restud/rdag135",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Review of Economic Studies",
+  "date": "2026-12-07",
+  "title": "Job Levels and Wages",
+  "authors": "Christian Bayer, Moritz Kuhn",
+  "url": "https://doi.org/10.1093/restud/rdag134",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Review of Economic Studies",
+  "date": "2026-12-09",
+  "title": "Optimal Bailouts in Diversified Financial Networks",
+  "authors": "Krishna Dasaratha, Santosh S Venkatesh, Rakesh Vohra",
+  "url": "https://doi.org/10.1093/restud/rdag120",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Review of Economic Studies",
+  "date": "2026-12-09",
+  "title": "Financial Frictions and the Market for Firms",
+  "authors": "Rafael Guntin, Federico Kochen",
+  "url": "https://doi.org/10.1093/restud/rdag136",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Review of Economic Studies",
+  "date": "2026-12-09",
+  "title": "Committing to Grow: Employment Targets and Firm Dynamics",
+  "authors": "Ufuk Akcigit, Harun Alp, André Diegmann, Nicolas Serrano-Velarde",
+  "url": "https://doi.org/10.1093/restud/rdag137",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Quarterly Journal of Economics",
+  "date": "2026-12-12",
+  "title": "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War",
+  "authors": "Luis Bosshart, Matthias Weigand",
+  "url": "https://doi.org/10.1093/qje/qjag064",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Quarterly Journal of Economics",
+  "date": "2026-12-11",
+  "title": "The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana",
+  "authors": "Esther Duflo, Pascaline Dupas, Michael Kremer",
+  "url": "https://doi.org/10.1093/qje/qjag063",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-14",
+  "title": "DP22281 Time Pressure and Heterogeneous Coordination in the Stag Hunt Game",
+  "authors": "Marianna Belloc, Ennio Bilancini, Leonardo Boncinelli, Simone D'Alessandro",
+  "url": "https://cepr.org/publications/dp22281",
+  "programme": "Public Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-14",
+  "title": "DP22284 Inference for Macroeconomic Policy Counterfactuals",
+  "authors": "Daniel Lewis, Utso Pal Mustafi",
+  "url": "https://cepr.org/publications/dp22284",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-14",
+  "title": "DP22282 History-Dependent Discrimination: When Statistical Discrimination Outlives Its Statistical Basis",
+  "authors": "Sebastian Goerg, Abu Siddique, Michael Vlassopoulos, Yves Zenou",
+  "url": "https://cepr.org/publications/dp22282",
+  "programme": "Public Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-14",
+  "title": "DP22283 Rising Gaps, Falling Inequality: Wealth in Sweden, 1999–2020",
+  "authors": "Olle Hammar, Paula Roth, Felicia Stokke, Daniel Waldenström",
+  "url": "https://cepr.org/publications/dp22283",
+  "programme": "Public Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-14",
+  "title": "DP22280 Double Duty: A Subsidy Design for Quality Promotion and Price Discipline",
+  "authors": "Colleen Carey, Ying Fan, Yiyi Zhou",
+  "url": "https://cepr.org/publications/dp22280",
+  "programme": "Industrial Organization, Public Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-13",
+  "title": "DP22279 Dominant Firms and Systemic Cyber Risk: An Empirical Study",
+  "authors": "Teyyub Mutallimov, Tyler Moore, Neil Gandal",
+  "url": "https://cepr.org/publications/dp22279",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-12",
+  "title": "DP22278 Two Shades of Institutional Investors: Quants vs. Traditional",
+  "authors": "Ron Kaniel, Gideon Saar, Sheridan Titman, Pingle Wang",
+  "url": "https://cepr.org/publications/dp22278",
+  "programme": "Asset Pricing",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-12",
+  "title": "DP22276 Cities and Peers: How Governments Can(not) Lead Collective Effort Against Climate Change",
+  "authors": "Jakob Famulok, Michael Kosfeld, Christine Laudenbach",
+  "url": "https://cepr.org/publications/dp22276",
+  "programme": "Organizational Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-12",
+  "title": "DP22277 The Age of Unrealized Uncertainty",
+  "authors": "Francesco Bianchi, Sydney Ludvigson, Sai Ma, Bill Shu",
+  "url": "https://cepr.org/publications/dp22277",
+  "programme": "Monetary Economics and Fluctuations, Asset Pricing",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-11",
+  "title": "DP22274 Empire Building, Wages and Output",
+  "authors": "Francesco Caselli",
+  "url": "https://cepr.org/publications/dp22274",
+  "programme": "Macroeconomics and Growth",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-11",
+  "title": "DP22275 Shifting Influence? China and the 2025 U.S. Aid Retrenchment",
+  "authors": "Andreas Fuchs, Valentin Lang, Andrea Presbitero, Johannes Rosenbusch",
+  "url": "https://cepr.org/publications/dp22275",
+  "programme": "Development Economics, International Macroeconomics and Finance",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-11",
+  "title": "DP22272 Stablecoin 101: A sectoral analysis across regulatory regimes",
+  "authors": "Gianluca Benigno, Boris Hofmann",
+  "url": "https://cepr.org/publications/dp22272",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-11",
+  "title": "DP22273 The Macroeconomic Effects of a Crypto Winter",
+  "authors": "Francesco Bianchi, Guillermo Ordoñez, David Rappoport",
+  "url": "https://cepr.org/publications/dp22273",
+  "programme": "Monetary Economics and Fluctuations, Asset Pricing",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-11",
+  "title": "DP22271 Inflation Volatility and Forecast Passthrough",
+  "authors": "Isaac Baley, Felipe Bordini, Javier Turen",
+  "url": "https://cepr.org/publications/dp22271",
+  "programme": "International Macroeconomics and Finance, Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-10",
+  "title": "DP22269 When Non-Natives Compete for Top Schools: Displacement and Attainment in Primary Education",
+  "authors": "Elisa Facchetti, Francesco Fasani, Elisabetta Pasini, Barbara Petrongolo",
+  "url": "https://cepr.org/publications/dp22269",
+  "programme": "Labour Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-10",
+  "title": "DP22270 An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies",
+  "authors": "Yue Yu, Carol Shiue, Wolfgang Keller",
+  "url": "https://cepr.org/publications/dp22270",
+  "programme": "Economic History",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-10",
+  "title": "DP22268 Trade Policy Cooperation under the World Trade Organisation: 1995 - 2019",
+  "authors": "Meredith A. Crowley, Pauline Wibaux",
+  "url": "https://cepr.org/publications/dp22268",
+  "programme": "International Trade and Regional Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-09",
+  "title": "DP22267 Electricity Generation, Carbon Pricing, and Air Quality: Evidence from the EU ETS",
+  "authors": "Nico Lukas Kasparetz, Laure de Preux, Ulrich Wagner",
+  "url": "https://cepr.org/publications/dp22267",
+  "programme": "Climate Change and the Environment",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22261 Monetary Policy Expectations of Sophisticated Investors",
+  "authors": "Patrick Coggi, Francesco Franzoni, Pietro Lazzaretto, Michael Weber",
+  "url": "https://cepr.org/publications/dp22261",
+  "programme": "Monetary Economics and Fluctuations, Asset Pricing",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22266 Robust Comparison of Experiments",
+  "authors": "Ricardo Alonso",
+  "url": "https://cepr.org/publications/dp22266",
+  "programme": "Industrial Organization, Organizational Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22265 Mixed-Frequency Considerations for Functional VARs",
+  "authors": "Stephanie Ettmeier, Chi Hyun Kim, Frank Schorfheide",
+  "url": "https://cepr.org/publications/dp22265",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22263 The Mechanics of Recoveries",
+  "authors": "Antonio Fatás, Ilian Mihov",
+  "url": "https://cepr.org/publications/dp22263",
+  "programme": "Monetary Economics and Fluctuations, Macroeconomics and Growth",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22259 Convenience Yields as Fiscal Backing in a Currency Union",
+  "authors": "Sebastian Schmidt",
+  "url": "https://cepr.org/publications/dp22259",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22260 Robust Bayesian VARs through Power Posteriors",
+  "authors": "Florian Huber, Massimiliano Marcellino, Tobias Scheckel",
+  "url": "https://cepr.org/publications/dp22260",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22264 Debt Overhang versus Liquidity: Equilibrium Transitions in Heterogeneous-Agent Economies",
+  "authors": "Abdoulaye Ndiaye",
+  "url": "https://cepr.org/publications/dp22264",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22258 Dire Straits? Optimal Monetary-Fiscal Policy When Shocks and Policies Redistribute",
+  "authors": "Lukasz Rachel, Morten Ravn",
+  "url": "https://cepr.org/publications/dp22258",
+  "programme": "International Macroeconomics and Finance, Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-08",
+  "title": "DP22262 Imperfect Risk Sharing and Unstable Monetary Unions",
+  "authors": "Edouard Challe, Antoine Frech",
+  "url": "https://cepr.org/publications/dp22262",
+  "programme": "International Macroeconomics and Finance, Monetary Economics and Fluctuations",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-07",
+  "title": "DP22257 In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+  "authors": "David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna Salomons",
+  "url": "https://cepr.org/publications/dp22257",
+  "programme": "Labour Economics",
+  "collecte": "2026-12-14"
+ },
+ {
+  "source": "Review of Economic Studies",
   "date": "2026-12-01",
   "title": "The Roles of Borrower Private Information and Mortgage Relief Design in Foreclosure Prevention",
   "authors": "Lauri Kytömaa",
