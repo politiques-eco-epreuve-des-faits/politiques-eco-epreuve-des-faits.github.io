@@ -1,6 +1,680 @@
 [
  {
   "source": "Review of Economic Studies",
+  "date": "2026-12-15",
+  "title": "High-Skill Immigration, Offshore R&D, and Firm Dynamics",
+  "authors": "Jingting Fan, Eunhee Lee, Valerie Smeets",
+  "url": "https://doi.org/10.1093/restud/rdag138",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Review of Economic Studies",
+  "date": "2026-12-16",
+  "title": "Learning from Viral Information",
+  "authors": "Krishna Dasaratha, Kevin He",
+  "url": "https://doi.org/10.1093/restud/rdag141",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Who Benefits from U.S. Permitting Reform?",
+  "authors": "Kyle C. Meng, Ivan Rudik",
+  "url": "https://doi.org/10.3386/w36147",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "On the Sharing of New Knowledge through Academic Journals",
+  "authors": "Lorenzo Ductor, Marcel Fafchamps, Sanjeev Goyal, Fulin Guo",
+  "url": "https://doi.org/10.3386/w36148",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Decision Assistance and Steering in Health Insurance",
+  "authors": "Ian McCarthy, Evan Saltzman",
+  "url": "https://doi.org/10.3386/w36149",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Differential Impacts of Medicare, Medicaid, and Private Health Insurance",
+  "authors": "Marcus Dillender",
+  "url": "https://doi.org/10.3386/w36150",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Age of Unrealized Uncertainty",
+  "authors": "Francesco Bianchi, Sydney C. Ludvigson, Sai Ma, Zhi Quan (Bill) Shu",
+  "url": "https://doi.org/10.3386/w36151",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence",
+  "authors": "Filipe R. Campante, Davin Chor",
+  "url": "https://doi.org/10.3386/w36152",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Conduct in U.S. Labor Markets",
+  "authors": "Michael Rubens, Bradley Setzler, Chen Yeh",
+  "url": "https://doi.org/10.3386/w36153",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Tax Time: The Price Effects of Synchronized Transfers",
+  "authors": "Erich Muehlegger, David S. Rapson",
+  "url": "https://doi.org/10.3386/w36154",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Walking Out: The Lasting Consequences of Student-Led School Shutdowns",
+  "authors": "Catalina Morales Lema, Cristina Riquelme, Sergio S. Urzúa",
+  "url": "https://doi.org/10.3386/w36155",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies",
+  "authors": "Yue Yu, Carol H. Shiue, Wolfgang Keller",
+  "url": "https://doi.org/10.3386/w36156",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers",
+  "authors": "Jacob Bastian",
+  "url": "https://doi.org/10.3386/w36157",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship",
+  "authors": "Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, Owen M. Zidar, Eric Zwick",
+  "url": "https://doi.org/10.3386/w36158",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network",
+  "authors": "Catherine Asher, Brian Jacob, Chihiro Tanigawa",
+  "url": "https://doi.org/10.3386/w36159",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "A Theory of Complexity Aversion",
+  "authors": "Xavier Gabaix",
+  "url": "https://doi.org/10.3386/w36160",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Dissecting Treasury Market Resilience",
+  "authors": "Kristy A. E. Jansen, Wenhao Li, Lukas Schmid",
+  "url": "https://doi.org/10.3386/w36161",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Regulatory Capability and FinTech Innovation",
+  "authors": "Murillo Campello, Lin William Cong, Diemo Dietrich",
+  "url": "https://doi.org/10.3386/w36162",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Measuring Hidden Inter-dependence: A Conceptual Framework and an Application to US-China Linkages",
+  "authors": "Kun Cai, Zhi Wang, Shang-Jin Wei, Kunfu Zhu",
+  "url": "https://doi.org/10.3386/w36163",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Artificial Intelligence and the Brave New World in Finance",
+  "authors": "Markus K. Brunnermeier",
+  "url": "https://doi.org/10.3386/w36164",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Optimal (Un)Conventional Monetary Policy",
+  "authors": "Andrey Alexandrov, Markus K. Brunnermeier",
+  "url": "https://doi.org/10.3386/w36165",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Where the Young Learn: AI and the Pipeline of Experts",
+  "authors": "Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
+  "url": "https://doi.org/10.3386/w36166",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-11-01",
+  "title": "JPE Turnaround Times",
+  "authors": "",
+  "url": "https://doi.org/10.1086/745051",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-11-01",
+  "title": "Recent Referees",
+  "authors": "",
+  "url": "https://doi.org/10.1086/745351",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-11-01",
+  "title": "Front Matter",
+  "authors": "",
+  "url": "https://doi.org/10.1086/745350",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-12-16",
+  "title": "College Application Mistakes and the Design of Information Policies at Scale",
+  "authors": "Tomas Larroucau, Ignacio Rios, Anaïs Fabre, Christopher Neilson",
+  "url": "https://doi.org/10.1086/745387",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-12-16",
+  "title": "Breaking the Spiral of Silence",
+  "authors": "Yuen Ho, Yihong Huang",
+  "url": "https://doi.org/10.1086/745388",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Journal of Political Economy",
+  "date": "2026-12-16",
+  "title": "Pocketbook Politics: The Impact of Wealth on Political Preferences and Participation",
+  "authors": "Anton Brännlund, David Cesarini, Karl-Oskar Lindgren, Erik Lindqvist, Sven Oskarsson, Robert Östling",
+  "url": "https://doi.org/10.1086/745386",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22327 THE VALUE GAP: EUROPE CANNOT SCALE",
+  "authors": "Bo Becker, Efraim Benmelech, Joao Monteiro",
+  "url": "https://cepr.org/publications/dp22327",
+  "programme": "Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22319 Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in",
+  "authors": "Giorgia Piacentino, Jason Donaldson, Xiaobo Yu",
+  "url": "https://cepr.org/publications/dp22319",
+  "programme": "Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22330 Investor heterogeneity in corporate governance",
+  "authors": "Doron Levit, Nadya Malenko",
+  "url": "https://cepr.org/publications/dp22330",
+  "programme": "Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22322 Trade Credit: From Bilateral Contracts to Production Networks",
+  "authors": "Mariassunta Giannetti",
+  "url": "https://cepr.org/publications/dp22322",
+  "programme": "International Macroeconomics and Finance, Industrial Organization, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22331 The Impact of Financial Education: Evidence from a Randomized Trial Linked to Administrative Data",
+  "authors": "Miguel Ferreira, Diogo Mendes, Andre F. Silva",
+  "url": "https://cepr.org/publications/dp22331",
+  "programme": "Public Economics, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22332 Ethics and Trust in the Market for Financial Advisors",
+  "authors": "John Thanassoulis",
+  "url": "https://cepr.org/publications/dp22332",
+  "programme": "Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22324 Finance and the Politics of Corporate Externalities",
+  "authors": "Nadya Malenko",
+  "url": "https://cepr.org/publications/dp22324",
+  "programme": "Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22325 The Inefficient Markets Hypothesis: A Theory of Casino Capitalism",
+  "authors": "Christian Hellwig",
+  "url": "https://cepr.org/publications/dp22325",
+  "programme": "Monetary Economics and Fluctuations, Asset Pricing, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22318 Sovereign Bond Restructuring: Commitment vs Flexibility",
+  "authors": "Giorgia Piacentino, Jason Donaldson, Lukas Kremens",
+  "url": "https://cepr.org/publications/dp22318",
+  "programme": "International Macroeconomics and Finance, Asset Pricing, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22326 Talking the ESG Tightrope: Between Greenwashing and Greenhushing",
+  "authors": "Robin Döttling, Sehoon Kim, Magdalena Rola-Janicka",
+  "url": "https://cepr.org/publications/dp22326",
+  "programme": "Political Economy, Banking and Corporate Finance, Climate Change and the Environment",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22321 How Large Is Private Debt in Europe? Narrow and Broad Definitions and the Reporting Gap",
+  "authors": "Sascha Steffen",
+  "url": "https://cepr.org/publications/dp22321",
+  "programme": "Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22323 Hedging Risk May Not Hedge Uncertainty: The Case of Venture Capital",
+  "authors": "Paolo Fulghieri, David Dicks",
+  "url": "https://cepr.org/publications/dp22323",
+  "programme": "Asset Pricing, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22333 Cross-asset Risk Allocation of Dealer Banks",
+  "authors": "Wenxin Du, Falk Bräuning, Hillary Stein",
+  "url": "https://cepr.org/publications/dp22333",
+  "programme": "Asset Pricing, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22334 Corporate Organizational Structure and Decarbonization",
+  "authors": "Lukas Roth, Henri Servaes, Ane Tamayo",
+  "url": "https://cepr.org/publications/dp22334",
+  "programme": "Organizational Economics, Banking and Corporate Finance, Climate Change and the Environment",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22328 The Political Consequences of Stakeholder Governance",
+  "authors": "Doron Levit, Paul Voss",
+  "url": "https://cepr.org/publications/dp22328",
+  "programme": "Political Economy, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22320 The Deposit Demand Channel of Quantitative Easing",
+  "authors": "Ragnar Juelsrud, Kjetil Stiansen, Plamen Nenov, Olav Syrstad",
+  "url": "https://cepr.org/publications/dp22320",
+  "programme": "Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22329 Beyond the Mandate: Personal Risk Preferences and Fund Risk-Taking",
+  "authors": "Gianpaolo Parise, Kim Peijnenburg",
+  "url": "https://cepr.org/publications/dp22329",
+  "programme": "Asset Pricing, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22335 The Iron Rations of the Banking System: Liquid Asset Requirements, Buffers, and Usability",
+  "authors": "Mark Carlson, Kilian Rieder",
+  "url": "https://cepr.org/publications/dp22335",
+  "programme": "Economic History, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22305 Political selection and the quality of institutions: A synthetic approach",
+  "authors": "Francisco Beltrán Tapia, Alfonso Díez Minguela, Rebeca Echávarri-Aguinaga",
+  "url": "https://cepr.org/publications/dp22305",
+  "programme": "Economic History",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22316 Trade Models, Trade Elasticities, and the Gains from Trade",
+  "authors": "Ina Simonovska, Michael Waugh",
+  "url": "https://cepr.org/publications/dp22316",
+  "programme": "International Macroeconomics and Finance, International Trade and Regional Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22306 Do Elites Persist under Regime Change? Evidence on a Structural Break at the Russian Revolution",
+  "authors": "Tom Eeckhout, Andrei Markevich, Koen Schoors",
+  "url": "https://cepr.org/publications/dp22306",
+  "programme": "Economic History, Political Economy",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22317 Firm-to-Firm Financial Linkages and Dollar Risk Transmission",
+  "authors": "Bryan Hardy, Felipe Saffie, Ina Simonovska",
+  "url": "https://cepr.org/publications/dp22317",
+  "programme": "International Macroeconomics and Finance, International Trade and Regional Economics, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22308 In Search of Geoeconomic Payoffs",
+  "authors": "Andrei Levchenko, Nitya Pandalai-Nayar, Henry Young",
+  "url": "https://cepr.org/publications/dp22308",
+  "programme": "International Trade and Regional Economics, Political Economy",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22310 Population Diversity and the Deep Origins of Political Institutions",
+  "authors": "Oded Galor, Marc Klemp",
+  "url": "https://cepr.org/publications/dp22310",
+  "programme": "Economic History, Macroeconomics and Growth, Political Economy",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22309 Political Effects of Social Media",
+  "authors": "Ruben Enikolopov, Maria Petrova",
+  "url": "https://cepr.org/publications/dp22309",
+  "programme": "Political Economy",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22312 Diagnostic expectations in the foreign exchange market",
+  "authors": "Benjamin Born, Gernot Müller, Niklas Schüler, Martin Wolf",
+  "url": "https://cepr.org/publications/dp22312",
+  "programme": "International Macroeconomics and Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22314 Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking",
+  "authors": "Ahmad Lashkaripour, Ina Simonovska",
+  "url": "https://cepr.org/publications/dp22314",
+  "programme": "International Macroeconomics and Finance, International Trade and Regional Economics, Macroeconomics and Growth, Political Economy",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22311 The Interpersonal Transmission of Bias in Expert Judgement: Theory and Evidence",
+  "authors": "Filipe Campante, Davin Chor",
+  "url": "https://cepr.org/publications/dp22311",
+  "programme": "International Trade and Regional Economics, Political Economy",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22313 International Currency Competition",
+  "authors": "Christopher Clayton, Amanda Dos Santos, Matteo Maggiori, Jesse Schreger",
+  "url": "https://cepr.org/publications/dp22313",
+  "programme": "International Macroeconomics and Finance, International Trade and Regional Economics, Monetary Economics and Fluctuations, Macroeconomics and Growth, Political Economy, Asset Pricing",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22307 Estimating Strategic Response in Sequential Data",
+  "authors": "Daniel Klinenberg, Eli Berman, Esteban Klor",
+  "url": "https://cepr.org/publications/dp22307",
+  "programme": "Political Economy",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-20",
+  "title": "DP22315 Contract Enforcement and Young Firm Capital Structure: A Global Perspective",
+  "authors": "Gonzalo Basante, Ina Simonovska",
+  "url": "https://cepr.org/publications/dp22315",
+  "programme": "Development Economics, International Macroeconomics and Finance, Macroeconomics and Growth, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-19",
+  "title": "DP22304 The College Wage Premium in the Generative AI Era",
+  "authors": "José Azar, Mireia Giné, Javier Sanz Espín",
+  "url": "https://cepr.org/publications/dp22304",
+  "programme": "Labour Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-19",
+  "title": "DP22303 Measuring Biodiversity Loss Like a Trade Economist: Zeros, Index Numbers, Substitution and the Living Planet Index",
+  "authors": "Céline Azémar, Rodolphe Desbordes, Markus Eberhardt",
+  "url": "https://cepr.org/publications/dp22303",
+  "programme": "International Trade and Regional Economics, Climate Change and the Environment",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-18",
+  "title": "DP22299 Unlocking central banks’ vaults: Dollar dominance and the reserves of nations",
+  "authors": "Serkan Arslanalp, Hiro Ito, Alexandre Lauwers, Arnaud Mehl",
+  "url": "https://cepr.org/publications/dp22299",
+  "programme": "International Macroeconomics and Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-18",
+  "title": "DP22300 Generative AI and Unemployment",
+  "authors": "David Dorn, Giulian Etingin-Frati, Jeremias Klaeui, Andreas I. Mueller, Michael Siegenthaler",
+  "url": "https://cepr.org/publications/dp22300",
+  "programme": "Labour Economics, Monetary Economics and Fluctuations, Macroeconomics and Growth",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-18",
+  "title": "DP22302 Search Advertising and the Cold-Start Problem",
+  "authors": "Maarten Janssen, Thomas Jungbauer, Cole Williams",
+  "url": "https://cepr.org/publications/dp22302",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-18",
+  "title": "DP22301 Don’t Differentiate Your Future Self: Deep Learning with Best-Response Gradients for a Markov Perfect Equilibrium",
+  "authors": "Mahdi Ebrahimi Kahou, Lilia Maliar",
+  "url": "https://cepr.org/publications/dp22301",
+  "programme": "Monetary Economics and Fluctuations, Macroeconomics and Growth",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-17",
+  "title": "DP22298 Misaligned by Acquisition: Product-Domain Alignment and Employee Exit after Acquisitions",
+  "authors": "Johannes Loh, Pooyan Khashabi, Tobias Kretschmer",
+  "url": "https://cepr.org/publications/dp22298",
+  "programme": "Organizational Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-17",
+  "title": "DP22297 Hysterectomies and Labor Institutions in Rural India",
+  "authors": "Aditi Bhowmick, Lucia Corno, Alexia Delfino, Eliana La Ferrara",
+  "url": "https://cepr.org/publications/dp22297",
+  "programme": "Development Economics, Labour Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-16",
+  "title": "DP22295 Immigrant care workers and women's response to an increase in retirement age",
+  "authors": "Bianca Balsimelli Ghelli, Giovanni Peri, Michele Raitano",
+  "url": "https://cepr.org/publications/dp22295",
+  "programme": "Labour Economics, Organizational Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-16",
+  "title": "DP22296 Scholars and the Machine - On Automation and Academic Performance",
+  "authors": "Alessio Garau, Alessio Moro, Marco Nieddu",
+  "url": "https://cepr.org/publications/dp22296",
+  "programme": "Macroeconomics and Growth",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22292 The Cost of Losing China: Import Exposure in the Age of Geoeconomics",
+  "authors": "Céline Azémar, Rodolphe Desbordes, Markus Eberhardt",
+  "url": "https://cepr.org/publications/dp22292",
+  "programme": "International Trade and Regional Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22290 Beyond the Target: M&A Decisions and Rival Ownership",
+  "authors": "Miguel Antón, José Azar, Mireia Giné, Luca X. Lin",
+  "url": "https://cepr.org/publications/dp22290",
+  "programme": "Industrial Organization, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22287 The Wage Effects of Generative AI",
+  "authors": "José Azar, Mireia Giné, Javier Sanz Espín",
+  "url": "https://cepr.org/publications/dp22287",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22285 Why Do Firms Prefer the US over the EU?",
+  "authors": "Hugo Reichardt, Ricardo Reis",
+  "url": "https://cepr.org/publications/dp22285",
+  "programme": "Macroeconomics and Growth",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22294 Child Equity Funds: A Path to Higher Stock Market Participation?",
+  "authors": "Luigi Guiso, Tullio Jappelli, Claudio Michelacci",
+  "url": "https://cepr.org/publications/dp22294",
+  "programme": "Asset Pricing",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22288 Vertical Integration in Platforms: Two-sided Monetization and Commitments",
+  "authors": "Radostina Shopova",
+  "url": "https://cepr.org/publications/dp22288",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22293 Why the current global wine industry crisis?",
+  "authors": "Kym Anderson",
+  "url": "https://cepr.org/publications/dp22293",
+  "programme": "International Trade and Regional Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22289 AI Adoption and the Demand for Managerial Expertise",
+  "authors": "Liudmila Alekseeva, José Azar, Mireia Giné, Sampsa Samila",
+  "url": "https://cepr.org/publications/dp22289",
+  "programme": "Labour Economics, Organizational Economics",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22291 The Vote is Cast: The Effect of Corporate Governance on Shareholder Value",
+  "authors": "Vicente Cuñat, Mireia Giné, Maria Guadalupe",
+  "url": "https://cepr.org/publications/dp22291",
+  "programme": "Asset Pricing, Banking and Corporate Finance",
+  "collecte": "2026-12-21"
+ },
+ {
+  "source": "Review of Economic Studies",
   "date": "2026-12-08",
   "title": "Does Speculation in Financial Markets have Real Effects?",
   "authors": "Tao Li, MarK Loewenstein",
