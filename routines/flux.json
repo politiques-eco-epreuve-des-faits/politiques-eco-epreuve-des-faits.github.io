@@ -1,6 +1,860 @@
 [
  {
   "source": "Review of Economic Studies",
+  "date": "2026-12-23",
+  "title": "Inflation and Real Activity over the Business Cycle",
+  "authors": "Francesco Bianchi, Giovanni Nicoló, Dongho Song",
+  "url": "https://doi.org/10.1093/restud/rdag140",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "Review of Economic Studies",
+  "date": "2026-12-22",
+  "title": "Precautionary Mismatch",
+  "authors": "Jincheng (Eric) Huang, Xincheng Qiu",
+  "url": "https://doi.org/10.1093/restud/rdag143",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "Quarterly Journal of Economics",
+  "date": "2026-12-23",
+  "title": "How Tariffs Affect Trade Deficits",
+  "authors": "Iván Werning, Arnaud Costinot",
+  "url": "https://doi.org/10.1093/qje/qjag065",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "Quarterly Journal of Economics",
+  "date": "2026-12-23",
+  "title": "Why Are We Conscious? A Social Scientific Explanation",
+  "authors": "Chris Bidner, Patrick Francois",
+  "url": "https://doi.org/10.1093/qje/qjag066",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Center of the World Economy: Past, Present, and Future",
+  "authors": "Jeffrey Sachs",
+  "url": "https://doi.org/10.3386/w36105",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+  "authors": "Christopher Campos, Eric Chyn, Ryan Lee, John Singleton",
+  "url": "https://doi.org/10.3386/w36146",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "How the Great Recession Shaped U.S. Fertility Rates",
+  "authors": "Geer Ang, Martha Bailey, Lisa Dettling",
+  "url": "https://doi.org/10.3386/w36133",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Him Too? Analyzing the Effects of Epstein Connections",
+  "authors": "Marina Gertsberg, Michaela Pagel, Ekaterina Volkova",
+  "url": "https://doi.org/10.3386/w36135",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Human Capital Circulation among Israelis: Evidence from LinkedIn",
+  "authors": "Itai Ater, Paul Gompers, Zak Hirsch, Jonah Weiniger",
+  "url": "https://doi.org/10.3386/w36116",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Cross-asset Risk Allocation of Dealer Banks",
+  "authors": "Falk Bräuning, Wenxin Du, Hillary Stein",
+  "url": "https://doi.org/10.3386/w36125",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Geographic Funding Risk and Market Power in Deposit Markets",
+  "authors": "Juan Martin Morelli, Matias Moretti, Venky Venkateswaran",
+  "url": "https://doi.org/10.3386/w36126",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Effects of Exposure to Waterborne Lead on AFQT Scores",
+  "authors": "Joseph Ferrie, Bhashkar Mazumder, Karl Schulze",
+  "url": "https://doi.org/10.3386/w36128",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Labor Market Returns to College Grades",
+  "authors": "Kennedy Johnston, Jonathan Meer",
+  "url": "https://doi.org/10.3386/w36140",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Shape of Beliefs: Forecast Skewness and Treasury Bonds",
+  "authors": "Adem Atmaz, Michael Bauer, Andrea Buffa, Mikhail Chernov",
+  "url": "https://doi.org/10.3386/w36127",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Rare Earth Supply Chains: Predatory Pricing for Strategic Dominance",
+  "authors": "Jaedo Choi, Nitya Pandalai-Nayar, Hiroshi Toma",
+  "url": "https://doi.org/10.3386/w36117",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Mixed-Frequency Considerations for Functional VARs",
+  "authors": "Stephanie Ettmeier, Chi Hyun Kim, Frank Schorfheide",
+  "url": "https://doi.org/10.3386/w36131",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Optimal Dose Stretching Under Vaccine Supply Constraints",
+  "authors": "Michael Kremer, Christopher Snyder, Witold Więcek",
+  "url": "https://doi.org/10.3386/w36111",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The [Christmas]times They Are A-Changin’",
+  "authors": "Michał Myck, Daniel Hamermesh",
+  "url": "https://doi.org/10.3386/w36112",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Aggregating the Effect of Bank Credit Supply Shocks on Firms",
+  "authors": "Juan Herreño",
+  "url": "https://doi.org/10.3386/w36122",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Majority Voting with Multidimensional Single-Crossing Preferences",
+  "authors": "Joshua Gans",
+  "url": "https://doi.org/10.3386/w36130",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Homeownership and the Cost of Living",
+  "authors": "Gabriel Chodorow-Reich, Edward Glaeser, Xavier Jaravel, Avi Lipton",
+  "url": "https://doi.org/10.3386/w36145",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Working from Home: Heterogeneous Gains and the Role of Managers",
+  "authors": "Alessandra Fenizia, Tom Kirchmaier",
+  "url": "https://doi.org/10.3386/w36132",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "In Heels and Backwards: The Economic Cost of Women Doing More for Less",
+  "authors": "David Autor, Simen Markussen, Martin Nybom, Pascual Restrepo, Knut Røed, Anna Salomons",
+  "url": "https://doi.org/10.3386/w36123",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Public Paid Leave and Private Benefits: Evidence on Crowd-Out and Welfare",
+  "authors": "Johanna Catherine Maclean, Stefan Pichler, Nicolas Ziebarth",
+  "url": "https://doi.org/10.3386/w36115",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Finance and the Politics of Corporate Externalities",
+  "authors": "Nadya Malenko",
+  "url": "https://doi.org/10.3386/w36143",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "How Do Venture Capitalists Make Decisions? Ten Years Later",
+  "authors": "Paul Gompers, Will Gornall, Steven Kaplan, Ilya Strebulaev",
+  "url": "https://doi.org/10.3386/w36114",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Forecast Information: A Practitioner’s Guide to Incorporating AI Predictions Into Empirical Measurement",
+  "authors": "Ryan Kessler, Dmitry Taubinsky",
+  "url": "https://doi.org/10.3386/w36129",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The H-1B Wage Gap and the Bonus Bias",
+  "authors": "George Borjas",
+  "url": "https://doi.org/10.3386/w36141",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Occupational Income Scores for the U.S. Full-Count Censuses, 1850-1950: Construction and Validation",
+  "authors": "Joseph Ferrie",
+  "url": "https://doi.org/10.3386/w36144",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Structural Transformation of Land and the Carbon Balance",
+  "authors": "Nicolas Coeurdacier, Cécile Gaubert, Emeric Henry",
+  "url": "https://doi.org/10.3386/w36119",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Beyond Beliefs: Experimental Evidence on Follow-Through Frictions at School Transitions",
+  "authors": "Carla Coccia, Eric Edmonds, Martina Jakob, Mauricio Romero",
+  "url": "https://doi.org/10.3386/w36121",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Gender Views: A Mission Impossible for Women and a Restricted Path for Men",
+  "authors": "Joshua Dean, Christine Exley, David Klinowski, Muriel Niederle, Heather Sarsons",
+  "url": "https://doi.org/10.3386/w36124",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Labor Market Costs of Mental Health: Evidence from Depression, Anxiety, and Self-harm",
+  "authors": "Emily Cuddy, Ronja Helénsdotter, Elisa Jácome, Asenat Mantovani",
+  "url": "https://doi.org/10.3386/w36137",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "A Theory of Partial Automation: Will Jobs be Commoditized or Winner-Take-All?",
+  "authors": "Tianyu Fan, Pascual Restrepo",
+  "url": "https://doi.org/10.3386/w36136",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Non-Parametric Identification of Demand Using Variation in Product Availability",
+  "authors": "Adam Dearing",
+  "url": "https://doi.org/10.3386/w36139",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Unconditional Transfers, Food Security, and Newborn Health",
+  "authors": "Pablo Blanchard, Noemí Katzkowicz, Victor Lavy",
+  "url": "https://doi.org/10.3386/w36138",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Early Childhood Programs Change Test Scores but Do They Change Brain Activity?",
+  "authors": "Karen Ye, Anya Samek, Keith Yoder, Jean Decety, Ali Hortaçsu, John List",
+  "url": "https://doi.org/10.3386/w36113",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The What and How of Measuring Digital Platform Work",
+  "authors": "Anne Polivka",
+  "url": "https://doi.org/10.3386/w36120",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Coworkers and Careers: Workplace Skill Composition and the Upward Mobility of Non-College Workers",
+  "authors": "Francis Dillon, Edward Glaeser, William Kerr",
+  "url": "https://doi.org/10.3386/w36118",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Coverage Without Capacity? Doula Supply and the Effectiveness of Medicaid Doula Coverage Policies",
+  "authors": "Sara Markowitz",
+  "url": "https://doi.org/10.3386/w36142",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Do Recreational Marijuana Laws Ignite Youth Vaping?",
+  "authors": "Joaquin Arellanes, Anthony Chuo, Dhaval Dave, Joseph Sabia",
+  "url": "https://doi.org/10.3386/w36134",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Macroeconomic Effects of a Crypto Winter",
+  "authors": "Francesco Bianchi, Guillermo Ordoñez, David E. Rappoport",
+  "url": "https://doi.org/10.3386/w36167",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "In Search of Geoeconomic Payoffs",
+  "authors": "Andrei A. Levchenko, Nitya Pandalai-Nayar, Henry Young",
+  "url": "https://doi.org/10.3386/w36168",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Limits of AI Trading",
+  "authors": "Winston Wei Dou, Itay Goldstein, Zigang Li, Liyan Yang",
+  "url": "https://doi.org/10.3386/w36170",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "When Does AI's Bitter Lesson Hold?",
+  "authors": "Joshua S. Gans",
+  "url": "https://doi.org/10.3386/w36172",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Human Decisions and Machine Predictions in Multistage Systems",
+  "authors": "E. Jason Baron, Will S. Dobbie, Richard Lombardo, Ashesh Rambachan, Joseph P. Ryan",
+  "url": "https://doi.org/10.3386/w36173",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Intergenerational Correlation in Mortality: The Role of Chronic Conditions",
+  "authors": "Dan Zeltzer, Liran Einav, Joseph Rashba, Nicholas Scott-Hearn, Ran D. Balicer",
+  "url": "https://doi.org/10.3386/w36174",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "International Currency Competition",
+  "authors": "Christopher Clayton, Amanda Dos Santos, Matteo Maggiori, Jesse Schreger",
+  "url": "https://doi.org/10.3386/w36175",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Missing Covariance: Perceived Consumption Risk and Household Portfolio Choice",
+  "authors": "Olivier Coibion, Yuriy Gorodnichenko, Kiyea Jin, Michael Weber",
+  "url": "https://doi.org/10.3386/w36176",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "What Do Certifications Certify?",
+  "authors": "Mark L. Egan, Gregor Matvos, Amit Seru, Hanbin Yang",
+  "url": "https://doi.org/10.3386/w36177",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Lottery-Based Estimates of the Effects of Denver Public Schools’ Preschool",
+  "authors": "Parag A. Pathak, Anand V. Shah",
+  "url": "https://doi.org/10.3386/w36178",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Double Duty: A Subsidy Design for Quality Promotion and Price Discipline",
+  "authors": "Colleen Carey, Ying Fan, Yiyi Zhou",
+  "url": "https://doi.org/10.3386/w36179",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Data-Center Backlash and Political Risk to the AI Build-Out",
+  "authors": "Junho Choi, Harrison Hong",
+  "url": "https://doi.org/10.3386/w36180",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Economics of Adolescence - A Changing Critical Period",
+  "authors": "Adriana Lleras-Muney, Tauhidur Rahman, Carson Zhang",
+  "url": "https://doi.org/10.3386/w36181",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Strategic Vulnerability and Optimal Tariffs: Theory and Evidence on De-risking",
+  "authors": "Ahmad Lashkaripour, Ina Simonovska",
+  "url": "https://doi.org/10.3386/w36182",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Beyond Stars: A Bayesian Shapley Framework for Model Comparison with an Application to the Phillips Curve",
+  "authors": "David Rapach, Tao Zha",
+  "url": "https://doi.org/10.3386/w36183",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "AI for Scientific Discovery: How Researchers Use Claude",
+  "authors": "Johannes Hermle, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim N. Massenkoff, Peter McCrory",
+  "url": "https://doi.org/10.3386/w36184",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "When to Raise and What to Sell: Evidence and Disagreement in Venture Finance",
+  "authors": "Joshua S. Gans",
+  "url": "https://doi.org/10.3386/w36185",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Production Networks as Risk-Allocation Technologies: Static Neutrality and Dynamic Non-Neutrality",
+  "authors": "Andre Victor D. Luduvice, Eugenio I. Rojas, Felipe Saffie",
+  "url": "https://doi.org/10.3386/w36186",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Financial Liberalizations, Booms, and Crashes",
+  "authors": "Maximilian Grimm, Moritz Schularick, Emil Verner",
+  "url": "https://doi.org/10.3386/w36187",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Pricing Off Accounting Costs",
+  "authors": "Michel Gutmann, Kunal Sangani",
+  "url": "https://doi.org/10.3386/w36188",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Fertility and Growth: Past, Present, and Future",
+  "authors": "Minki Kim, Michèle Tertilt, Tom Vogl",
+  "url": "https://doi.org/10.3386/w36189",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Multinational Production and Trade Policy",
+  "authors": "Agustin Gutierrez, Sebastian Heise, Nicolo Rizzotti, Felix Tintelnot",
+  "url": "https://doi.org/10.3386/w36190",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Challenging Core Assumptions of International Trade Modeling: Income and Substitution Elasticities, Choke Prices and Incomes",
+  "authors": "James R. Markusen",
+  "url": "https://doi.org/10.3386/w36191",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Dynamically Aligned Workforce Grant Aid for Postsecondary Education",
+  "authors": "Rajeev Darolia, Chuanyi Guo, Kangwook Noh, Emily Wilcox Walls, Ron Zimmer",
+  "url": "https://doi.org/10.3386/w36192",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Financial Statement Analysis",
+  "authors": "Itzhak Ben-David, Alex Chinco",
+  "url": "https://doi.org/10.3386/w36193",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "A Demand-side Theory of Debt Intolerance",
+  "authors": "Caio O. Dantas, Eugenio I. Rojas, Felipe Saffie, César Sosa-Padilla",
+  "url": "https://doi.org/10.3386/w36194",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Investment Tournaments",
+  "authors": "Efraim Benmelech, Nicolas Crouzet, Janice C. Eberly",
+  "url": "https://doi.org/10.3386/w36195",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Spatial Distribution of Markups",
+  "authors": "Jonathan Becker, Chris Edmond, Virgiliu Midrigan, Daniel Xu",
+  "url": "https://doi.org/10.3386/w36196",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Justifying Policies with Models: The Role of Fit",
+  "authors": "Chad W. Kendall, Pascal Nieder, Jakob Weber",
+  "url": "https://doi.org/10.3386/w36197",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Age Sets, Accountability, and the Balance of Power: Evidence from Villages in Rural Congo",
+  "authors": "Sara Lowes, Eduardo Montero, Nathan Nunn, James A. Robinson",
+  "url": "https://doi.org/10.3386/w36198",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Systemic Risk in Financial Networks Revisited: Debt Dilution as a Backdoor Bail-in",
+  "authors": "Jason R. Donaldson, Giorgia Piacentino, Xiaobo Yu",
+  "url": "https://doi.org/10.3386/w36199",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Wealth Dynamics Without Stationarity: U.S. Inequality and the Racial Gap",
+  "authors": "Jess Benhabib, Alberto Bisin, Mi Luo",
+  "url": "https://doi.org/10.3386/w36200",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "When Speed Becomes a Target: Deadlines, Disclosure, and Outcomes in Judicial Foreclosure Auctions",
+  "authors": "Jane Yi Jiang, Ginger Zhe Jin, Qiyao Zhou",
+  "url": "https://doi.org/10.3386/w36201",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Breaking with Shareholder Primacy: VC Investment in PBCs",
+  "authors": "Jun Chen, Filippo Mezzanotti",
+  "url": "https://doi.org/10.3386/w36202",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Doing Regression Discontinuity Designs",
+  "authors": "Alberto Abadie, Joshua Angrist, Brigham Frandsen, Jörn-Steffen Pischke",
+  "url": "https://doi.org/10.3386/w36203",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Commodity Prices and Volatility in Response to Anticipated Climate Change",
+  "authors": "Roberto Zuniga, A. Nam Tran, Wolfram Schlenker, Michael J. Roberts",
+  "url": "https://doi.org/10.3386/w36204",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "The Price of Luck: Cultural Superstitions and Price Setting",
+  "authors": "Yuriy Gorodnichenko, Oleksandr Talavera, Zhuangchen Wu",
+  "url": "https://doi.org/10.3386/w36205",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Going for Broker? Intermediation in Health Insurance Markets",
+  "authors": "Anran Li, Tong Liu, Anthony T. Lo Sasso, Nicholas Tilipman",
+  "url": "https://doi.org/10.3386/w36206",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Firm Sourcing After a Border Closure: Evidence from Rwanda-Uganda",
+  "authors": "Andrew B. Bernard, Arnaud Dyevre, John Spray",
+  "url": "https://doi.org/10.3386/w36207",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Revisiting Results on Historical Immigrant Assimilation and Mobility with New Data and Linking Algorithms",
+  "authors": "Ran Abramitzky, Leah Platt Boustan, Katherine Eriksson, Mi Liu",
+  "url": "https://doi.org/10.3386/w36208",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "NBER",
+  "date": "2026-12",
+  "title": "Designing Electric Vehicle Subsidies for Equity and Efficiency",
+  "authors": "Hunt Allcott, Levi Kiefer, Hyuk-Soo Kwon, Tess Snyder",
+  "url": "https://doi.org/10.3386/w36209",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-26",
+  "title": "DP22353 Which Errors to Commit? Approval Regulation with Self-Selection",
+  "authors": "Nenad Kos, Marco Ottaviani",
+  "url": "https://cepr.org/publications/dp22353",
+  "programme": "Industrial Organization, Organizational Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-26",
+  "title": "DP22356 AI Personalization and Belief Confirmation",
+  "authors": "Michael Thaler, Ze Wang",
+  "url": "https://cepr.org/publications/dp22356",
+  "programme": "Political Economy",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-26",
+  "title": "DP22355 Hard Facts or Cheap Talk? Strategic Communication and Policy Change in Regulatory Rulemaking",
+  "authors": "Bradley Hackinen, Giuseppe Carenini, Jean Tirole, Francesco Trebbi",
+  "url": "https://cepr.org/publications/dp22355",
+  "programme": "Industrial Organization, Political Economy",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-26",
+  "title": "DP22354 Defense Dynamics: A Quantitative Model of War",
+  "authors": "Galo Nuño, Philipp Renner, Dominic Rohner, Simon Scheidegger",
+  "url": "https://cepr.org/publications/dp22354",
+  "programme": "Monetary Economics and Fluctuations, Political Economy",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-25",
+  "title": "DP22352 Mind the Break-Up: When Policy Disrupts Firms’ Supply Chains",
+  "authors": "Holger Breinlich, Elsa Leromain, Martina Magli",
+  "url": "https://cepr.org/publications/dp22352",
+  "programme": "International Trade and Regional Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-24",
+  "title": "DP22351 Higher-Order Perturbation in Sequence Space: the Certainty Correspondence",
+  "authors": "Adrien Auclert, Rodolfo Rigato, Matthew Rognlie, Ludwig Straub",
+  "url": "https://cepr.org/publications/dp22351",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-23",
+  "title": "DP22349 War Accounting",
+  "authors": "Gernot Müller, Willi Mutschler",
+  "url": "https://cepr.org/publications/dp22349",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-23",
+  "title": "DP22348 Scoring Auctions with Price Exposure",
+  "authors": "Natalia Fabra, Gerard Llobet",
+  "url": "https://cepr.org/publications/dp22348",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-23",
+  "title": "DP22347 The Anatomy of Anticompetitive Agreements",
+  "authors": "Guillem Gordo i Bach, Flavio Toxvaerd, Haokai Zhang",
+  "url": "https://cepr.org/publications/dp22347",
+  "programme": "Industrial Organization",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-23",
+  "title": "DP22350 Overlapping Geopolitical Shocks: Monetary Policy in the Fog of War",
+  "authors": "Simone Ferretti, Vivien Lewis, Yves Schüler",
+  "url": "https://cepr.org/publications/dp22350",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-22",
+  "title": "DP22345 Skill Scarcity and the Price of Artificial Intelligence",
+  "authors": "Francesco Amodio",
+  "url": "https://cepr.org/publications/dp22345",
+  "programme": "Development Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-22",
+  "title": "DP22346 Mainstreaming Tokenized Finance: How Money Market Funds are Going Digital",
+  "authors": "Matteo Aquilina, Alfred Lehar, Federico Ravenna, Lorenzo Schönleber",
+  "url": "https://cepr.org/publications/dp22346",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-22",
+  "title": "DP22343 Inflation at Work: Greasing the Wheels or Throwing Sand in the Gears?",
+  "authors": "Jafet Baca, Isaac Baley, Andres Blanco, Andres Drenik",
+  "url": "https://cepr.org/publications/dp22343",
+  "programme": "International Macroeconomics and Finance, Monetary Economics and Fluctuations",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-22",
+  "title": "DP22342 The Price of Luck: Cultural Superstitions and Price Setting",
+  "authors": "Yuriy Gorodnichenko, Oleksandr Talavera, Zhuangchen Wu",
+  "url": "https://cepr.org/publications/dp22342",
+  "programme": "Monetary Economics and Fluctuations",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-22",
+  "title": "DP22344 The Innovation Engel Curve",
+  "authors": "Vasco Carvalho, Nir Jaimovich, Sergio Rebelo",
+  "url": "https://cepr.org/publications/dp22344",
+  "programme": "Macroeconomics and Growth",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22341 Peace Rules! The impact of a rules-based international order on peace",
+  "authors": "Francisco Eslava, Rui Esteves, Dominic Rohner",
+  "url": "https://cepr.org/publications/dp22341",
+  "programme": "Economic History, Political Economy",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22336 How Capital Can Increase the Efficiency of Production",
+  "authors": "Paul Brimble, Rob Garlick, Kate Orkin",
+  "url": "https://cepr.org/publications/dp22336",
+  "programme": "Development Economics, Macroeconomics and Growth, Public Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22338 Is Altruism Futile? Altruistic Career Choices in General Equilibrium",
+  "authors": "Martin Mattsson",
+  "url": "https://cepr.org/publications/dp22338",
+  "programme": "Labour Economics, Political Economy, Public Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22340 The Equilibrium Effects of Automatic Enrollment in Health Insurance",
+  "authors": "Giancarlo Buitrago, Paul Rodríguez-Lesmes, Natalia Serna, Marcos Vera-Hernández",
+  "url": "https://cepr.org/publications/dp22340",
+  "programme": "Industrial Organization, Public Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22337 Predistribute Education or Redistribute Income: What do More Than 100 Studies on Optimal Income Taxation and Education Subsidies Tell Us?",
+  "authors": "Ravi Kanbur, Jukka Pirttilä, Terhi Ravaska, Matti Tuomala",
+  "url": "https://cepr.org/publications/dp22337",
+  "programme": "Public Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-21",
+  "title": "DP22339 Fertility and Growth: Past, Present, and Future",
+  "authors": "Minki Kim, Michèle Tertilt, Tom Vogl",
+  "url": "https://cepr.org/publications/dp22339",
+  "programme": "Development Economics, Macroeconomics and Growth, Public Economics",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "CEPR",
+  "date": "2026-12-15",
+  "title": "DP22286 Dissecting Treasury Market Resilience",
+  "authors": "Kristy Jansen, Wenhao Li, Lukas Schmid",
+  "url": "https://cepr.org/publications/dp22286",
+  "programme": "Asset Pricing",
+  "collecte": "2026-12-28"
+ },
+ {
+  "source": "Review of Economic Studies",
   "date": "2026-12-15",
   "title": "High-Skill Immigration, Offshore R&D, and Firm Dynamics",
   "authors": "Jingting Fan, Eunhee Lee, Valerie Smeets",
